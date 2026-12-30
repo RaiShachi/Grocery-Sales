@@ -3,6 +3,10 @@
 ## Project Overview
 An interactive Excel dashboard built to analyse grocery sales data and identify trends in sales, profitability, product performance, discounts, and geographical performance.
 
+## Dashboard Preview
+
+![Supermart Grocery Sales Dashboard](dashboard_preview.png)
+
 ## Tools Used
 - Microsoft Excel
 - PivotTables and PivotCharts
